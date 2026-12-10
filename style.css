@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #ffe4f0, #fff0f7, #fce0f0);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    color: #944764;
+    flex-direction: column;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.65);
+    border: 2px solid #ffd0e5;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(204, 104, 150, 0.15);
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    color: #b44e79;
+    margin-bottom: 10px;
+}
+
+.game-container > p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.info span {
+    background: #fff0f7;
+    border: 2px solid #f5b8d5;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 1.1rem;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+.card {
+    aspect-ratio: 3 / 4;
+    background: linear-gradient(135deg, #ffb9dc, #f78fc3);
+    border: 5px solid white;
+    outline: 2px solid #efa3cb;
+    border-radius: 20px;
+    box-shadow: 0 6px 0 #e9a1c6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card.flipped,
+.card.matched {
+    background: #fff8fc;
+}
+
+.card.matched {
+    border-color: #f8c7df;
+    cursor: default;
+}
+
+button {
+    border: none;
+    padding: 16px 45px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #e96da8, #d94b91);
+    color: white;
+    font-family: inherit;
+    font-size: 1.1rem;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #b9447d;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 0 #b9447d;
+}
+
+button:active {
+    transform: translateY(3px);
+    box-shadow: 0 3px 0 #b9447d;
+}.footer{
+    color:#b47791;
+    margin-top:30px;
+    text-align:center;
+    padding:15px ;
+    border-top: 1px solid #f5cddd;
+    font-size:0.85rem;
+width:100%;
+
+}.footer span{
+    color:#c99caf;
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+    .game-container {
+        padding: 22px 15px;
+    }
+
+    .board {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+
+    .info {
+        gap: 10px;
+    }
+
+    .info span {
+        padding: 10px 16px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .board {
+        gap: 9px;
+    }
+
+    .card {
+        border-radius: 13px;
+    }
+}
